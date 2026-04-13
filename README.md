@@ -1,8 +1,8 @@
-# 🏠 Housing Planning Dashboard
+# Housing Planning Dashboard
 
 A full-stack application designed to help you track, analyze, and compare property listings. It uniquely integrates a local knowledge base (like an Obsidian vault) with web scraping and AI-powered insights.
 
-## ✨ Features
+## Features
 
 - **Smart Ingestion**: Scrape property data directly from URLs using a high-stealth Playwright browser to bypass bot detection.
 - **AI-Powered Analysis**: Extract structured YAML from listings and generate elegant, airy Markdown comparisons using local **Ollama** models or **Google Gemini**.
@@ -11,7 +11,7 @@ A full-stack application designed to help you track, analyze, and compare proper
 - **Dynamic Categories**: Create and manage property folders (e.g., Osaka, Berlin, Ingolstadt) directly from the UI.
 - **Clean UI**: A modern Next.js interface with dark mode support and beautiful typography for AI reports.
 
-## 🚀 Quick Start
+## Quick Start
 
 From the project root, simply run the provided shell script:
 
@@ -26,7 +26,7 @@ This script will:
 3. Perform health checks for AI services.
 4. Start both the FastAPI backend (:8000) and Next.js frontend (:3000).
 
-## ⚙️ Configuration
+## Configuration
 
 Copy the example environment file and fill in your keys:
 
@@ -39,14 +39,14 @@ Key settings in \`backend/.env\`:
 - \`OLLAMA_MODEL\`: e.g., "qwen3:8b"
 - \`EXCHANGE_RATE_API_KEY\`: For real-time currency conversion.
 
-## 🛠 Tech Stack
+## Tech Stack
 
 - **Frontend**: Next.js 15+, Tailwind CSS 4, React Markdown, Recharts.
 - **Backend**: FastAPI, Pydantic v2, SQLite (aiosqlite).
 - **Automation**: Playwright + Stealth, Watchdog (file sync).
 - **AI**: Ollama (local) or Google Generative AI.
 
-## 📁 Project Structure
+## Project Structure
 
 - \`frontend/\`: Next.js application.
 - \`backend/\`: FastAPI service.
